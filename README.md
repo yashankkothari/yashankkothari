@@ -12,7 +12,6 @@ data engineer · ai/ml tinkerer · game dev in progress · cs2 enjoyer
 ## 🛠️ what i'm up to
 
 - 🏦 shipping etl pipelines and reconciliation jobs at my day job
-- 🎲 building **[pixopoly](https://pixopoly-website.vercel.app)**, my pixel-art board game, in godot
 - ✍️ writing about data, agents and llms at **[yashank.site](https://www.yashank.site)**
 - 🧪 poking at llm agents, evals and local models to see what breaks
 
